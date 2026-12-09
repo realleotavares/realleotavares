@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/realleotavares/">
-    <img src="https://raw.githubusercontent.com/realleotavares/refs/heads/main/LeonardoTavares.png" alt="Leonardo Tavares" width="1024" />
+   <img src="LeonardoTavares.png" alt="Leonardo Tavares" width="1024" />
   </a>
 </p>
 
